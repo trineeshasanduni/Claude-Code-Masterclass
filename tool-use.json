@@ -1,0 +1,41 @@
+{
+  "session_id": "0c17d57a-6701-4f2e-95da-03af89f60ee2",
+  "transcript_path": "/Users/fcxmac01/.claude/projects/-Users-fcxmac01-Documents-GitHub-pocket-heist/0c17d57a-6701-4f2e-95da-03af89f60ee2.jsonl",
+  "cwd": "/Users/fcxmac01/Documents/GitHub/pocket_heist",
+  "permission_mode": "default",
+  "hook_event_name": "PostToolUse",
+  "tool_name": "Edit",
+  "tool_input": {
+    "file_path": "/Users/fcxmac01/Documents/GitHub/pocket_heist/app/(public)/login/page.tsx",
+    "old_string": "        <h2 className=\"form-title\">Log in to Your Account</h2>",
+    "new_string": "        <h1 className=\"form-title\">Log in to Your Account</h1>",
+    "replace_all": false
+  },
+  "tool_response": {
+    "filePath": "/Users/fcxmac01/Documents/GitHub/pocket_heist/app/(public)/login/page.tsx",
+    "oldString": "        <h2 className=\"form-title\">Log in to Your Account</h2>",
+    "newString": "        <h1 className=\"form-title\">Log in to Your Account</h1>",
+    "originalFile": "export default function SignupPage() {\n  return (\n    <div className=\"center-content\">\n      <div className=\"page-content\">\n        <h2 className=\"form-title\">Log in to Your Account</h2>\n      </div>\n    </div>\n  )\n}",
+    "structuredPatch": [
+      {
+        "oldStart": 2,
+        "oldLines": 7,
+        "newStart": 2,
+        "newLines": 7,
+        "lines": [
+          "   return (",
+          "     <div className=\"center-content\">",
+          "       <div className=\"page-content\">",
+          "-        <h2 className=\"form-title\">Log in to Your Account</h2>",
+          "+        <h1 className=\"form-title\">Log in to Your Account</h1>",
+          "       </div>",
+          "     </div>",
+          "   )"
+        ]
+      }
+    ],
+    "userModified": false,
+    "replaceAll": false
+  },
+  "tool_use_id": "toolu_017WNVed4RcKARG9sZ9jJedA"
+}
