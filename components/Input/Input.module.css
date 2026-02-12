@@ -1,0 +1,32 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-heading);
+}
+
+.input {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  background-color: var(--color-lighter);
+  color: var(--color-body);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+  color: var(--color-heading);
+}
+
+.input::placeholder {
+  color: var(--color-body);
+  opacity: 0.6;
+}
